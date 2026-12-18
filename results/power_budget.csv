@@ -1,0 +1,6 @@
+paths,power_per_path_uw,above_assumed_threshold
+16,39434.834030012,True
+256,2464.677126876,True
+4096,154.042320430,True
+65536,9.627645027,True
+1000000,0.630957344,False
